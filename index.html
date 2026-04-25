@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinishAI | تشطيبات بالذكاء الاصطناعي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;800;900&family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     SPLASH SCREEN
+══════════════════════════════════════ -->
+<div id="splash">
+  <div class="splash-grid"></div>
+  <div class="splash-orb"></div>
+
+  <!-- corner brackets -->
+  <div class="splash-bracket tl"></div>
+  <div class="splash-bracket tr"></div>
+  <div class="splash-bracket bl"></div>
+  <div class="splash-bracket br"></div>
+
+  <!-- logo -->
+  <div class="splash-logo-wrap">
+    <div class="splash-icon">
+      <!-- house + AI spark SVG -->
+      <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 20L22 8L36 20V36H28V26H16V36H8V20Z" stroke="#4D6FFF" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="33" cy="11" r="5" fill="#00C6FF" opacity="0.9"/>
+        <path d="M33 8V14M30 11H36" stroke="#050E2B" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="splash-name">
+      <div class="s-dot"></div>
+      FinishAI
+    </div>
+
+    <div class="splash-tagline">AI · Interior Visualization · تشطيبات ذكية</div>
+  </div>
+
+  <!-- progress -->
+  <div class="splash-progress-wrap">
+    <div class="splash-progress-track">
+      <div class="splash-progress-bar" id="splashBar"></div>
+    </div>
+    <div class="splash-progress-label">
+      <span id="splashLabel">Initializing AI Engine...</span>
+      <span class="splash-counter" id="splashCounter">0%</span>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     NAV
+══════════════════════════════════════ -->
+<nav>
+  <div class="nav-logo">
+    <div class="dot"></div>
+    FinishAI
+  </div>
+  <div class="nav-lang">AR <span>/</span> EN</div>
+  <button class="nav-cta" onclick="document.getElementById('tool').scrollIntoView({behavior:'smooth'})">
+    ابدأ مجاناً · Try Free
+  </button>
+</nav>
+
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero">
+  <div class="grid-bg"></div>
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <div class="hero-tag">AI-Powered Interior Visualization · تصور داخلي بالذكاء الاصطناعي</div>
+
+  <h1 class="hero-title">
+    شوف مكانك<br>
+    <span class="line2">بعد التشطيب</span>
+    <span class="en">See your space before you build it</span>
+  </h1>
+
+  <p class="hero-sub">
+    ارفع صورة شقتك على المحارة، اختار الستايل اللي بتحبه،
+    وشوف التشطيب النهائي في ثوانٍ — مش محتاج خبرة تصميم.
+    <br>
+    <small style="font-family:'Space Grotesk',sans-serif;color:#5A6A9A;font-size:13px;margin-top:6px;display:block">
+      Upload your raw space photo, pick a style, and see the result instantly.
+    </small>
+  </p>
+
+  <div class="hero-btns">
+    <button class="btn-hero-primary" onclick="document.getElementById('tool').scrollIntoView({behavior:'smooth'})">
+      جرّب دلوقتي — مجاناً ✦
+    </button>
+    <button class="btn-hero-secondary" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'})">
+      كيف بيشتغل؟ · How it works
+    </button>
+  </div>
+
+  <div class="hero-stats">
+    <div>
+      <div class="hero-stat-num">500<span>+</span></div>
+      <div class="hero-stat-label">مشروع منجز · Projects Done</div>
+    </div>
+    <div>
+      <div class="hero-stat-num">32<span>s</span></div>
+      <div class="hero-stat-label">متوسط التوليد · Avg. Generation</div>
+    </div>
+    <div>
+      <div class="hero-stat-num">98<span>%</span></div>
+      <div class="hero-stat-label">رضا العملاء · Client Satisfaction</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     HOW IT WORKS
+══════════════════════════════════════ -->
+<section id="how">
+  <div class="section-tag">How It Works · كيف يعمل</div>
+  <h2 class="section-title">
+    ٣ خطوات بس وتشوف بيتك الجديد
+    <span class="sub">3 simple steps to your dream space</span>
+  </h2>
+
+  <div class="steps-row">
+    <div class="step-card" style="transition-delay:0s">
+      <div class="step-num">STEP 01</div>
+      <div class="step-icon-wrap">📸</div>
+      <h3>ارفع الصورة</h3>
+      <div class="en-sub">Upload Your Photo</div>
+      <p>صور مكانك على المحارة بأي موبايل — مش محتاج كاميرا احترافية أو إضاءة خاصة</p>
+    </div>
+    <div class="step-card" style="transition-delay:0.12s">
+      <div class="step-num">STEP 02</div>
+      <div class="step-icon-wrap">🎨</div>
+      <h3>اختار الستايل</h3>
+      <div class="en-sub">Choose Your Style</div>
+      <p>اختار من مجموعة ستايلات متخصصة — من المودرن للكلاسيك للمينيمال وأكتر</p>
+    </div>
+    <div class="step-card" style="transition-delay:0.24s">
+      <div class="step-num">STEP 03</div>
+      <div class="step-icon-wrap">✨</div>
+      <h3>شوف النتيجة</h3>
+      <div class="en-sub">See The Magic</div>
+      <p>الذكاء الاصطناعي يحول صورتك لتصور واقعي بالألوان والخامات اللي اخترتها</p>
+    </div>
+    <div class="step-card" style="transition-delay:0.36s">
+      <div class="step-num">STEP 04</div>
+      <div class="step-icon-wrap">📞</div>
+      <h3>احجز المعاينة</h3>
+      <div class="en-sub">Book a Consultation</div>
+      <p>عجبك الشكل؟ تواصل معنا فورًا ونبدأ التشطيب الفعلي بأحسن الأسعار</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     AI TOOL
+══════════════════════════════════════ -->
+<section id="tool">
+  <div class="tool-wrap">
+    <div class="section-tag">AI Tool · الأداة الذكية</div>
+    <h2 class="section-title" style="margin-bottom:40px">
+      صمّم مكانك دلوقتي
+      <span class="sub">Design your space right now</span>
+    </h2>
+
+    <!-- Upload Zone -->
+    <label class="upload-zone" id="uploadZone">
+      <input type="file" id="fileInput" accept="image/*">
+      <div class="upload-icon-wrap">🏠</div>
+      <h3>ارفع صورة مكانك</h3>
+      <div class="en">Upload your space photo</div>
+      <p>اسحب الصورة هنا أو اضغط للاختيار · JPG, PNG accepted</p>
+    </label>
+
+    <!-- Preview -->
+    <div class="preview-wrap" id="previewWrap">
+      <img id="previewImg" src="" alt="preview">
+      <div class="preview-overlay" id="previewOverlay"></div>
+      <div class="preview-badge">الصورة الأصلية · Original</div>
+      <button class="change-btn" onclick="resetAll()">تغيير · Change Photo</button>
+    </div>
+
+    <!-- Style Selection -->
+    <div class="styles-wrap" id="stylesWrap">
+      <div class="styles-label">Choose Your Style · اختار الستايل</div>
+      <div class="styles-grid" id="stylesGrid"></div>
+    </div>
+
+    <!-- Generate Button -->
+    <div class="gen-wrap" id="genWrap">
+      <button class="btn-gen" onclick="generate()">
+        ✨ شوف مكانك بعد التشطيب · Visualize My Space
+      </button>
+    </div>
+
+    <!-- Loading Screen -->
+    <div class="load-wrap" id="loadWrap">
+      <div class="load-ring"></div>
+      <div class="load-title">الذكاء الاصطناعي شغّال... · AI is working...</div>
+      <div class="load-sub">Analyzing your space and applying style</div>
+      <div class="load-steps">
+        <div class="load-step" id="ls1"><div class="step-dot"></div>🔍 تحليل الصورة · Analyzing image</div>
+        <div class="load-step" id="ls2"><div class="step-dot"></div>🎨 تطبيق الستايل · Applying style</div>
+        <div class="load-step" id="ls3"><div class="step-dot"></div>✨ توليد التصور · Generating result</div>
+        <div class="load-step" id="ls4"><div class="step-dot"></div>📝 إعداد التوصيات · Preparing recommendations</div>
+      </div>
+    </div>
+
+    <!-- AI Description Box -->
+    <div class="ai-box" id="aiBox">
+      <div class="ai-badge">AI Design Analysis · تحليل الذكاء الاصطناعي</div>
+      <p id="aiText"></p>
+    </div>
+
+    <!-- Result -->
+    <div class="result-wrap" id="resultWrap">
+      <div class="result-header">
+        <h3>🎉 تصورك جاهز! · Your vision is ready!</h3>
+        <div class="en">Compare before &amp; after</div>
+      </div>
+      <div class="ba-grid">
+        <div class="ba-panel">
+          <img id="beforeImg" src="" alt="before">
+          <div class="ba-label">قبل · Before</div>
+        </div>
+        <div class="ba-panel">
+          <canvas id="afterCanvas"></canvas>
+          <div class="ba-label after">بعد التشطيب · After ✨</div>
+        </div>
+      </div>
+      <div class="result-actions">
+        <button class="btn-res blue"    onclick="contactUs()">📞 احجز معاينة مجانية · Free Consultation</button>
+        <button class="btn-res outline" onclick="tryAgain()">🔄 ستايل تاني · Try Another Style</button>
+        <button class="btn-res outline" onclick="dlResult()">⬇ تحميل · Download</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <div class="foot-logo">
+    <div class="dot"></div>
+    FinishAI
+  </div>
+  <div class="foot-copy">
+    © 2025 FinishAI · Powered by Artificial Intelligence · مدعوم بالذكاء الاصطناعي
+  </div>
+</footer>
+
+
+<script src="main.js"></script>
+</body>
+</html>
